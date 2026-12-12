@@ -1,0 +1,6 @@
+{
+  "name": "KRONWERK — Студия архитектурного детейлинга",
+  "description": "Флагманская студия реставрационной полировки, антигравийной защиты PPF и керамического консервирования для коллекционных и спортивных автомобилей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
