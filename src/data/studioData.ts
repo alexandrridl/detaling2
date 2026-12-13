@@ -52,9 +52,9 @@ export interface CaseStudy {
   materials: string[];
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_detailing_bay_1797011402265.jpg';
-export const PAINT_UNPOLISHED_IMAGE = '/src/assets/images/studio_paint_unpolished_1797055620691.jpg';
-export const PAINT_CORRECTION_IMAGE = '/src/assets/images/studio_paint_correction_1797011404102.jpg';
+export const HERO_IMAGE = `${import.meta.env.BASE_URL}src/assets/images/hero_detailing_bay_1797011402265.jpg`;
+export const PAINT_UNPOLISHED_IMAGE = `${import.meta.env.BASE_URL}src/assets/images/studio_paint_unpolished_1797055620691.jpg`;
+export const PAINT_CORRECTION_IMAGE = `${import.meta.env.BASE_URL}src/assets/images/studio_paint_correction_1797011404102.jpg`;
 
 export const STUDIO_METRICS: StudioMetric[] = [
   {
@@ -123,7 +123,7 @@ export const CAPABILITIES: CapabilityItem[] = [
     description:
       'Раскрой материала с припуском под разбор ручек, молдингов и оптики. Без резов по лаку и видимых границ на гранях — с самовосстановлением мелких царапин при нагреве.',
     outcome: 'Защита от сколов на трассе и трек-днях',
-    image: '/src/assets/images/ppf_application_craft_1797011403974.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/ppf_application_craft_1797011403974.jpg`,
     imageAlt: 'Мастер наносит антигравийную полиуретановую пленку на переднее крыло спорткара',
     featured: true,
   },
@@ -162,7 +162,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     hours: '46 часов',
     glossGain: 'Сатин 18 GU',
     protectionLayer: '358 мкм итого',
-    image: '/src/assets/images/same_wall_porsche_gt3_1797056729925.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/same_wall_porsche_gt3_1797056729925.jpg`,
     imageAlt: 'Porsche 911 GT3 в основном боксе KRONWERK у фирменной стены с логотипом после оклейки Stealth PPF',
     challenge:
       'Автомобиль прибыл с тремя слоями заводского глянца British Racing Green и мелкими сколами на передней губе после перегона с автовоза.',
@@ -194,7 +194,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     hours: '38 часов',
     glossGain: '73.5 → 98.8 GU',
     protectionLayer: '364 мкм итого',
-    image: '/src/assets/images/same_wall_mercedes_amg_1797056732483.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/same_wall_mercedes_amg_1797056732483.jpg`,
     imageAlt: 'Черный Mercedes-AMG GT 63 в том же рабочем боксе KRONWERK у фирменной стены после полировки и керамики',
     challenge:
       'Классический черный солид Obsidian Black имел заметную сетку голограмм после предпродажной подготовки у дилера и риску по всей длине капота.',
@@ -226,7 +226,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     hours: '52 часа',
     glossGain: '78.1 → 97.4 GU',
     protectionLayer: '348 мкм итого',
-    image: '/src/assets/images/bay_range_rover_1797056247526.jpg',
+    image: `${import.meta.env.BASE_URL}src/assets/images/bay_range_rover_1797056247526.jpg`,
     imageAlt: 'Range Rover Autobiography SV в сборочном боксе KRONWERK рядом со стойкой пленок XPEL и SunTek',
     challenge:
       'Крупногабаритный флагманский внедорожник готовили к круглогодичной загородной эксплуатации и зимним трассам с активными реагентами.',
